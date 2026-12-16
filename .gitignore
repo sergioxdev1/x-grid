@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+playwright-report/
+test-results/
+.env*
+.vercel/
+public/build-info.json
+public/SOURCE.txt
+public/LICENSE.txt
+public/NOTICE.txt
+public/THIRD-PARTY-NOTICES.txt

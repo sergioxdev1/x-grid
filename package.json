@@ -1,27 +1,51 @@
 {
-  "name": "react-redux-realworld",
-  "version": "0.0.0",
+  "name": "x-grid",
+  "version": "1.0.0",
   "private": true,
-  "dependencies": {
-    "react": "15.6.1",
-    "redux": "3.7.2",
-    "marked": "0.3.6",
-    "react-dom": "15.6.1",
-    "prop-types": "15.5.10",
-    "superagent": "3.5.2",
-    "react-redux": "5.0.5",
-    "react-router": "3.0.5",
-    "redux-logger": "3.0.6",
-    "superagent-promise": "1.1.0",
-    "redux-devtools-extension": "2.13.2"
-  },
+  "type": "module",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/build-meta.mjs && tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "icons": "node scripts/icons.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "idb": "^8.0.0",
+    "lucide-react": "^0.468.0",
+    "papaparse": "^5.5.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "react-scripts": "latest"
+    "@eslint/js": "^9.0.0",
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.0.0",
+    "@types/papaparse": "^5.3.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.0.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.0",
+    "fake-indexeddb": "^6.0.0",
+    "globals": "^15.0.0",
+    "jsdom": "^26.0.0",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "typescript": "~5.7.3",
+    "typescript-eslint": "^8.0.0",
+    "vite": "^6.1.0",
+    "vite-plugin-pwa": "^1.0.0",
+    "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "exceljs": {
+      "unzipper": "^0.12.5",
+      "uuid": "^11.1.1"
+    }
   }
 }
