@@ -1,0 +1,70 @@
+/* Shared Pixcomp Open Suite brand dimensions. Keep in sync across the suite. */
+.brand.suite-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+.brand.suite-brand > .suite-brand__icon {
+  width: 50px;
+  height: 50px;
+  flex: 0 0 50px;
+  object-fit: contain;
+  mix-blend-mode: normal;
+  filter: drop-shadow(0 1px 3px #00000024);
+}
+.brand.suite-brand .suite-brand__copy {
+  min-width: 0;
+}
+.brand.suite-brand .suite-brand__name {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+  white-space: nowrap;
+}
+.brand.suite-brand .suite-brand__caption {
+  display: block;
+  margin-top: 3px;
+  font-size: 8px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.65px;
+  white-space: nowrap;
+}
+.suite-credit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 2px 0 calc(14px + env(safe-area-inset-bottom));
+  color: #626776;
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.suite-credit > span {
+  color: inherit;
+  font-size: 13px;
+  font-weight: 500;
+}
+.suite-credit > img {
+  box-sizing: content-box;
+  width: 80px;
+  height: 19px;
+  padding-left: 6px;
+  border-left: 1px solid #a6aaba;
+  object-fit: contain;
+}
+@media (max-width: 400px) {
+  .brand.suite-brand .beta {
+    display: none;
+  }
+}

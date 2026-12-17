@@ -529,11 +529,17 @@ export default function App() {
         />
       )}
       <aside className={`sidebar ${sidebar ? "open" : ""}`}>
-        <a className="brand" href="./" aria-label="X Grid inicio">
-          <img src="./x-grid-192.png" alt="X Grid" />
-          <div>
-            <strong>X Grid</strong>
-            <span>PIXCOMP OPEN SUITE</span>
+        <a className="brand suite-brand" href="./" aria-label="X Grid inicio">
+          <img
+            className="suite-brand__icon"
+            src="./x-grid.svg"
+            alt=""
+            width="50"
+            height="50"
+          />
+          <div className="suite-brand__copy">
+            <strong className="suite-brand__name">X Grid</strong>
+            <span className="suite-brand__caption">PIXCOMP OPEN SUITE</span>
           </div>
         </a>
         <button
@@ -653,13 +659,13 @@ export default function App() {
             <HelpCircle size={16} /> Ayuda y acerca de <span>v1.0</span>
           </button>
           <a
-            className="powered"
+            className="powered suite-credit"
             href="https://pixcomp.com/"
             target="_blank"
             rel="noreferrer"
           >
             <span>Powered by</span>
-            <img src="./pixcomp.svg" alt="Pixcomp" />
+            <img src="./pixcomp.svg" alt="Pixcomp" width="80" height="19" />
           </a>
         </footer>
       </aside>
@@ -1441,7 +1447,7 @@ export default function App() {
           </>
         ) : (
           <div className="welcome">
-            <img src="./x-grid-logo.png" alt="X Grid" />
+            <img src="./x-grid.svg" alt="X Grid" />
             <h1>Haz espacio para tus ideas.</h1>
             <p>Organiza, calcula y crea. Con conexión o sin ella.</p>
             <button
@@ -1633,7 +1639,7 @@ export default function App() {
             <div className="help-content">
               <img
                 className="about-logo"
-                src="./x-grid-logo.png"
+                src="./x-grid.svg"
                 alt="Logo X Grid"
               />
               <p>

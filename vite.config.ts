@@ -7,7 +7,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: "prompt",
-      includeAssets: ["x-grid-logo.png", "pixcomp.svg", "x-grid-apple.png"],
+      includeAssets: ["x-grid.svg", "pixcomp.svg", "x-grid-apple.png"],
       manifest: {
         id: "./",
         name: "X Grid",
