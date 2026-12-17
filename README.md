@@ -124,7 +124,7 @@ Pixcomp offers optional paid **customization, implementation and rollout, traini
 
 ## Pixcomp Open Suite
 
-X Grid and [X Note](https://github.com/sergioxdev1/x-note) are part of **Pixcomp Open Suite**, a project to make free, open-source apps available to everyone.
+X Grid, [X Demo](https://github.com/sergioxdev1/x-demo) and [X Note](https://github.com/sergioxdev1/x-note) are part of **Pixcomp Open Suite**, a project to make free, open-source apps available to everyone.
 
 <p align="center"><img src="docs/images/pixcomp-open-suite.png" alt="Pixcomp Open Suite" width="360"></p>
 
@@ -210,6 +210,6 @@ Pixcomp ofrece servicios opcionales de **adaptación, implementación y puesta e
 
 ### Pixcomp Open Suite
 
-X Grid y [X Note](https://github.com/sergioxdev1/x-note) forman parte de **Pixcomp Open Suite**, un proyecto para ofrecer aplicaciones gratuitas y de código abierto a todas las personas.
+X Grid, [X Demo](https://github.com/sergioxdev1/x-demo) y [X Note](https://github.com/sergioxdev1/x-note) forman parte de **Pixcomp Open Suite**, un proyecto para ofrecer aplicaciones gratuitas y de código abierto a todas las personas.
 
 <p align="center"><img src="docs/images/pixcomp-open-suite.png" alt="Pixcomp Open Suite" width="360"></p>
